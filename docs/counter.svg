@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80" viewBox="0 0 240 80" role="img" aria-labelledby="title">
+  <title id="title">Mechanical guestbook counter</title>
+  <defs>
+    <linearGradient id="steel" x2=".7" y2="1">
+      <stop stop-color="#dfe2de"/><stop offset=".44" stop-color="#b0b5b4"/><stop offset=".74" stop-color="#969ea2"/><stop offset="1" stop-color="#c9cecf"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#858780"/><stop offset=".23" stop-color="#dfddd1"/><stop offset=".52" stop-color="#f9f7ea"/><stop offset=".82" stop-color="#d3d1c5"/><stop offset="1" stop-color="#9a9b91"/>
+    </linearGradient>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#5f656b"/><stop offset=".28" stop-color="#e2e4e0"/><stop offset=".62" stop-color="#a2a5a7"/><stop offset="1" stop-color="#484e53"/>
+    </linearGradient>
+    <linearGradient id="red">
+      <stop stop-color="#8e3222"/><stop offset=".44" stop-color="#eb8965"/><stop offset="1" stop-color="#922d20"/>
+    </linearGradient>
+    <pattern id="brush" width="1" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 .5h1" stroke="#f5f8f7" stroke-opacity=".27"/>
+      <path d="M0 2.5h1" stroke="#1c2427" stroke-opacity=".10"/>
+    </pattern>
+    <clipPath id="windows">
+      <rect x="20" y="26" width="24" height="30" rx="2"/><rect x="47" y="26" width="24" height="30" rx="2"/>
+      <rect x="74" y="26" width="24" height="30" rx="2"/><rect x="101" y="26" width="24" height="30" rx="2"/>
+      <rect x="128" y="26" width="24" height="30" rx="2"/><rect x="155" y="26" width="24" height="30" rx="2"/>
+    </clipPath>
+  </defs>
+  <rect x="190" y="45" width="29" height="12" rx="2" fill="url(#metal)"/>
+  <rect x="7" y="15" width="186" height="61" rx="7" fill="#4b5359"/>
+  <rect x="7" y="12" width="186" height="60" rx="7" fill="url(#steel)" stroke="#838a8d"/>
+  <rect x="8" y="13" width="184" height="58" rx="6" fill="url(#brush)" stroke="#f8faf7" stroke-opacity=".67"/>
+  <rect x="17" y="23" width="165" height="36" rx="4" fill="#252a2d" stroke="#15191a"/>
+  <path d="M17 60h165" stroke="#f6f7f0" stroke-opacity=".72"/>
+  <g fill="url(#paper)">
+    <rect x="20" y="26" width="24" height="30" rx="2"/><rect x="47" y="26" width="24" height="30" rx="2"/>
+    <rect x="74" y="26" width="24" height="30" rx="2"/><rect x="101" y="26" width="24" height="30" rx="2"/>
+    <rect x="128" y="26" width="24" height="30" rx="2"/><rect x="155" y="26" width="24" height="30" rx="2"/>
+  </g>
+  <g clip-path="url(#windows)" fill="#15191a" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="22" font-weight="700">
+    <text id="digit-0" x="32" y="49">0</text><text id="digit-1" x="59" y="49">0</text><text id="digit-2" x="86" y="49">0</text>
+    <text id="digit-3" x="113" y="49">0</text><text id="digit-4" x="140" y="49">0</text><text id="digit-5" x="167" y="49">0</text>
+    <path d="M20 41h159" stroke="#201b1b" stroke-opacity=".2"/>
+  </g>
+  <g fill="#c7cbca" stroke="#666e73" stroke-width=".65">
+    <circle cx="14" cy="65" r="2.5"/><circle cx="186" cy="65" r="2.5"/>
+    <path d="m12.5 66.5 3-3m169 3 3-3"/>
+  </g>
+  <g id="lever-arm" transform="rotate(13 217 50)">
+    <rect x="213" y="9" width="8" height="43" rx="3.5" fill="url(#metal)"/>
+    <rect x="211" y="5" width="12" height="28" rx="4" fill="url(#red)" stroke="#8f3726"/>
+    <path d="M214 9v19m3-20v20m3-19v19" stroke="#732d20" stroke-opacity=".28"/>
+  </g>
+  <circle cx="217" cy="51" r="9" fill="url(#steel)" stroke="#717b80"/>
+  <circle cx="215" cy="49" r="2" fill="#eff1ec" fill-opacity=".72"/>
+</svg>
