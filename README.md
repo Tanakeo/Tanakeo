@@ -4,4 +4,9 @@ I’m a software engineer based in Almaty. I build backend services and web apps
 
 [Manga Reader](https://github.com/Tanakeo/manga-reader) · [Lox Interpreter](https://github.com/Tanakeo/Lox) · [LeetCode](https://leetcode.com/u/Amws/)
 
-![Profile views](https://count.getloli.com/@tanakeo-github?theme=eva&padding=7)
+---
+
+<div align="center">
+  <h3>Visitor Count</h3>
+  <p><img src="https://count.getloli.com/@tanakeo-github?theme=eva&amp;padding=7" width="315" height="100" alt="Visitor Count"></p>
+</div>
