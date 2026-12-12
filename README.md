@@ -8,5 +8,5 @@ I’m a software engineer based in Almaty. I build backend services and web apps
 
 <div align="center">
   <h3>Visitor Count</h3>
-  <p><img src="https://count.getloli.com/@tanakeo-github?theme=eva&amp;padding=7&amp;scale=0.28&amp;darkmode=0" alt="Visitor Count"></p>
+  <p><img src="https://count.getloli.com/@tanakeo-github?theme=eva&amp;padding=7&amp;scale=1&amp;darkmode=0" alt="Visitor Count"></p>
 </div>
